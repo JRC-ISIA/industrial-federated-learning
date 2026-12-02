@@ -98,7 +98,7 @@ pip install numpy pandas scipy scikit-learn matplotlib lightning torchmetrics
 ## Reproducing Paper Results
 Before running the experiments, ensure that all dependencies are correctly installed as described above. <br>
 
-Next, configure the experiment by modifying configs.py to specify the desired dataset, model, and learning paradigm from the following options:
+Next, configure the experiment by modifying config.py to specify the desired dataset, model, and learning paradigm from the following options:
 
 ``` 
 Datasets:
@@ -123,6 +123,7 @@ Finally, execute the main script:
 ```
 $ python main.py
 ```
+After the run finishes, the results are saved to the `results/` directory (configurable via `out_dir` in `config.py`).
 
 ## Data
 The Quanser Aero 2 Pick-and-Place Dataset (QAPPD) is available for download on Zenodo at the following link: 
